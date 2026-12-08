@@ -29,7 +29,7 @@ def stars(n: int, w: int, h: int) -> str:
 def hero() -> None:
     write(
         "hero.svg",
-        f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="Yi-Ho Chang, AI Engineer">
+        f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="Yi-Ho (Isaac) Chang, AI Engineer">
   <defs>
     <radialGradient id="sun" cx="50%" cy="50%" r="50%">
       <stop offset="0%" stop-color="#fff4c4"/>
@@ -47,7 +47,7 @@ def hero() -> None:
   <ellipse cx="1080" cy="70" rx="70" ry="16" fill="none" stroke="{CYAN}" stroke-opacity="0.28">
     <animateTransform attributeName="transform" type="rotate" from="0 1080 70" to="360 1080 70" dur="14s" repeatCount="indefinite"/>
   </ellipse>
-  <text x="64" y="108" fill="url(#name)" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="48" font-weight="600">Yi-Ho Chang</text>
+  <text x="64" y="108" fill="url(#name)" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="44" font-weight="600">Yi-Ho (Isaac) Chang</text>
   <text x="66" y="142" fill="{MUTED}" font-family="Consolas, ui-monospace, monospace" font-size="16">AI ENGINEER</text>
   <text x="66" y="178" fill="{CYAN}" font-family="Consolas, ui-monospace, monospace" font-size="14">vision x language  ·  models that work as one</text>
 </svg>

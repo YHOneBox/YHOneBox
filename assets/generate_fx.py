@@ -29,22 +29,12 @@ def heading(name: str, title: str, accent: str) -> None:
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="{BG}"/><stop offset="100%" stop-color="{BG2}"/>
     </linearGradient>
-    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="{accent}" stop-opacity="0"/>
-      <stop offset="45%" stop-color="{accent}"/>
-      <stop offset="100%" stop-color="{PURPLE}" stop-opacity="0"/>
-    </linearGradient>
   </defs>
   <rect width="1200" height="56" rx="6" fill="url(#bg)"/>
   <path d="M16,12 V44 M16,12 H38 M16,44 H38" fill="none" stroke="{accent}" stroke-width="1.5"/>
   <path d="M1184,12 V44 M1184,12 H1162 M1184,44 H1162" fill="none" stroke="{accent}" stroke-width="1.5"/>
-  <circle cx="54" cy="28" r="4.2" fill="{accent}">
-    <animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite"/>
-  </circle>
+  <circle cx="54" cy="28" r="4.2" fill="{accent}"/>
   <text x="72" y="34" fill="{accent}" font-family="IBM Plex Mono, ui-monospace, Consolas, monospace" font-size="17">{title}</text>
-  <rect y="50" width="220" height="3" rx="1.5" fill="url(#beam)">
-    <animate attributeName="x" values="-220;1200" dur="3.8s" repeatCount="indefinite"/>
-  </rect>
 </svg>
 ''',
     )
@@ -389,9 +379,9 @@ def footer() -> None:
 
 
 if __name__ == "__main__":
-    heading("deck", "▸  SYSTEM DECK", CYAN)
+    heading("deck", "▸  ABILITIES", CYAN)
     heading("core", "▸  ABILITY CORE", PURPLE)
-    heading("orbit", "▸  RESEARCH ORBIT", TEAL)
+    heading("orbit", "▸  RESEARCH", TEAL)
     heading("link", "▸  UPLINK", AMBER)
     matrix()
     radar()
