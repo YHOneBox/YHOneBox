@@ -4,7 +4,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-YHOneBox-181717?style=flat-square&logo=github)](https://github.com/YHOneBox)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-yi--ho--chang-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/yi-ho-chang/)
-[![Email](https://img.shields.io/badge/Email-signal-2ee6a6?style=flat-square)](mailto:onebox663269@gmail.com)
+[![Email](https://img.shields.io/badge/Email-isaac%40yihochang.dev-2ee6a6?style=flat-square)](mailto:isaac@yihochang.dev)
 [![Site](https://img.shields.io/badge/Site-yihochang.dev-b794f6?style=flat-square)](https://yihochang.dev)
 
 </div>
